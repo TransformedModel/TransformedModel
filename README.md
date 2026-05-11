@@ -1,4 +1,6 @@
-## Hi there 👋
+Hi there! I'm Niharika. 
+
+Learn more about me here 👉 [https://niharikakohli.com/](https://niharikakohli.com/)
 
 <!--
 **TransformedModel/TransformedModel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
